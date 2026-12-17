@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suvidha Saral | Education Made Easy</title>
+<meta name="description" content="Suvidha Saral - GSEB Study Materials, Gujarati Educational Resources, Question Paper Solutions and Computer Education.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f5f7ff;color:#202747;line-height:1.6}
+header{background:#142c68;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:bold}
+.logo span{color:#ffd34f}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.lang{padding:9px 14px;border:0;border-radius:7px;cursor:pointer;font-weight:bold}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#142c68,#426be2);color:white}
+.hero h1{font-size:42px;margin-bottom:12px}
+.hero p{font-size:19px;margin-bottom:25px}
+.btn{display:inline-block;background:#ffd34f;color:#142c68;padding:13px 25px;border-radius:8px;text-decoration:none;font-weight:bold;margin:6px}
+section{padding:55px 8%;text-align:center}
+h2{font-size:29px;color:#142c68;margin-bottom:12px}
+.intro{color:#626b85;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:28px}
+.card{background:white;padding:28px 20px;border-radius:13px;box-shadow:0 4px 18px #142c6812}
+.card h3{color:#2146a0;margin:12px 0}
+.icon{font-size:38px}
+.card p{color:#626b85;font-size:14px}
+.contact{background:#e8edff}
+footer{background:#142c68;color:white;text-align:center;padding:25px}
+footer a{color:#ffd34f;text-decoration:none}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SUVIDHA <span>SARAL</span></div>
+  <nav>
+    <a href="#home" data-gu="હોમ" data-en="Home">હોમ</a>
+    <a href="#about" data-gu="અમારા વિશે" data-en="About">અમારા વિશે</a>
+    <a href="#services" data-gu="સેવાઓ" data-en="Services">સેવાઓ</a>
+    <a href="#contact" data-gu="સંપર્ક" data-en="Contact">સંપર્ક</a>
+  </nav>
+  <button class="lang" onclick="toggleLanguage()">English</button>
+</header>
+
+<div class="hero" id="home">
+  <h1 id="welcome">સુવિધા સરલમાં આપનું સ્વાગત છે!</h1>
+  <p id="tagline">શિક્ષણને સરળ બનાવવાનો એક પ્રયાસ</p>
+  <a href="#services" class="btn" id="explore">અમારી સેવાઓ જુઓ</a>
+  <a href="#contact" class="btn" id="connect">સંપર્ક કરો</a>
+</div>
+
+<section id="about">
+  <h2 id="aboutTitle">સુવિધા સરલ વિશે</h2>
+  <p id="aboutText" class="intro">
+    સુવિધા સરલ એક શૈક્ષણિક પ્લેટફોર્મ છે.
+    અહીં વિદ્યાર્થીઓ માટે અભ્યાસ સામગ્રી,
+    પરીક્ષા માર્ગદર્શન અને કમ્પ્યુટર શિક્ષણ ઉપલબ્ધ કરાવવાનો હેતુ છે.
+  </p>
+</section>
+
+<section id="services">
+  <h2 id="serviceTitle">અમારી શૈક્ષણિક સેવાઓ</h2>
+  <p class="intro" id="serviceIntro">વિદ્યાર્થીઓ માટે ઉપયોગી શૈક્ષણિક સામગ્રી</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📚</div>
+      <h3 id="c1">GSEB અભ્યાસ સામગ્રી</h3>
+      <p id="p1">ધોરણ 10 અને અન્ય વર્ગો માટે અભ્યાસ સામગ્રી.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📝</div>
+      <h3 id="c2">Question Paper Solutions</h3>
+      <p id="p2">પ્રશ્નપત્રોના પ્રશ્નો અને તેમના ઉકેલો.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📖</div>
+      <h3 id="c3">Educational Books 2027</h3>
+      <p id="p3">વિદ્યાર્થીઓ માટે પરીક્ષા તૈયારીની પુસ્તકો.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3 id="c4">Computer Education</h3>
+      <p id="p4">કમ્પ્યુટર અને ડિજિટલ શિક્ષણનું માર્ગદર્શન.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌐</div>
+      <h3 id="c5">Gujarati & English</h3>
+      <p id="p5">ગુજરાતી અને અંગ્રેજી ભાષામાં શૈક્ષણિક માહિતી.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3 id="c6">Exam Preparation</h3>
+      <p id="p6">પરીક્ષાની તૈયારી માટે માર્ગદર્શન.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 id="contactTitle">અમારો સંપર્ક કરો</h2>
+  <p id="contactText">વધુ માહિતી માટે અમારો સંપર્ક કરો.</p>
+  <p style="margin:15px">📧 suvidhasaral.india@gmail.com</p>
+  <p>📱 9586154729</p>
+  <br>
+  <a class="btn" href="https://wa.me/919586154729" target="_blank">WhatsApp</a>
+  <a class="btn" href="mailto:suvidhasaral.india@gmail.com">Email Us</a>
+</section>
+
+<footer>
+  <p>© 2027 Suvidha Saral. All Rights Reserved.</p>
+  <p>Education Made Easy | Gujarati & English</p>
+</footer>
+
+<script>
+let english=false;
+
+function toggleLanguage(){
+ english=!english;
+
+ const gu={
+ welcome:"સુવિધા સરલમાં આપનું સ્વાગત છે!",
+ tagline:"શિક્ષણને સરળ બનાવવાનો એક પ્રયાસ",
+ explore:"અમારી સેવાઓ જુઓ",
+ connect:"સંપર્ક કરો",
+ aboutTitle:"સુવિધા સરલ વિશે",
+ aboutText:"સુવિધા સરલ એક શૈક્ષણિક પ્લેટફોર્મ છે. અહીં વિદ્યાર્થીઓ માટે અભ્યાસ સામગ્રી, પરીક્ષા માર્ગદર્શન અને કમ્પ્યુટર શિક્ષણ ઉપલબ્ધ કરાવવાનો હેતુ છે.",
+ serviceTitle:"અમારી શૈક્ષણિક સેવાઓ",
+ serviceIntro:"વિદ્યાર્થીઓ માટે ઉપયોગી શૈક્ષણિક સામગ્રી",
+ contactTitle:"અમારો સંપર્ક કરો",
+ contactText:"વધુ માહિતી માટે અમારો સંપર્ક કરો."
+ };
+
+ const en={
+ welcome:"Welcome to Suvidha Saral!",
+ tagline:"Making Education Simple",
+ explore:"Explore Our Services",
+ connect:"Contact Us",
+ aboutTitle:"About Suvidha Saral",
+ aboutText:"Suvidha Saral is an educational platform providing study materials, examination guidance and computer education for students.",
+ serviceTitle:"Our Educational Services",
+ serviceIntro:"Useful educational resources for students",
+ contactTitle:"Contact Us",
+ contactText:"Contact us for more information."
+ };
+
+ const data=english?en:gu;
+
+ Object.keys(data).forEach(id=>{
+ document.getElementById(id).textContent=data[id];
+ });
+
+ document.querySelectorAll("nav a").forEach(a=>{
+ a.textContent=a.dataset[english?"en":"gu"];
+ });
+
+ const titles=english?
+ ["GSEB Study Materials","Question Paper Solutions","Educational Books 2027","Computer Education","Gujarati & English","Exam Preparation"]:
+ ["GSEB અભ્યાસ સામગ્રી","Question Paper Solutions","Educational Books 2027","Computer Education","Gujarati & English","Exam Preparation"];
+
+ const descriptions=english?
+ ["Study materials for Class 10 and other classes.","Questions and solutions of question papers.","Exam preparation books for students.","Guidance in computer and digital education.","Educational information in Gujarati and English.","Guidance for examination preparation."]:
+ ["ધોરણ 10 અને અન્ય વર્ગો માટે અભ્યાસ સામગ્રી.","પ્રશ્નપત્રોના પ્રશ્નો અને તેમના ઉકેલો.","વિદ્યાર્થીઓ માટે પરીક્ષા તૈયારીની પુસ્તકો.","કમ્પ્યુટર અને ડિજિટલ શિક્ષણનું માર્ગદર્શન.","ગુજરાતી અને અંગ્રેજી ભાષામાં શૈક્ષણિક માહિતી.","પરીક્ષાની તૈયારી માટે માર્ગદર્શન."];
+
+ for(let i=0;i<6;i++){
+ document.getElementById("c"+(i+1)).textContent=titles[i];
+ document.getElementById("p"+(i+1)).textContent=descriptions[i];
+ }
+
+ document.querySelector(".lang").textContent=english?"ગુજરાતી":"English";
+ document.documentElement.lang=english?"en":"gu";
+}
+</script>
+
+</body>
+</html>
